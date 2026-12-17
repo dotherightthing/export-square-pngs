@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Export Square PNGs</name>
+  <id>nz.packlist.export-square-pngs</id>
+  <param name="dest" type="path" mode="folder_new" gui-text="Destination folder"/>
+  <param name="background" type="string" gui-text="Background hex colour (without #)">FFFFFF</param>
+  <param name="sizes" type="string" gui-text="Sizes in pixels (comma-separated)">16, 32, 64, 128, 256, 512, 1024, 2048</param>
+  <effect needs-live-preview="false">
+    <object-type>all</object-type>
+  <effects-menu>
+      <submenu name="Export"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="shell">export-square-pngs.sh</command>
+  </script>
+</inkscape-extension>
