@@ -7,7 +7,11 @@ The default output sizes are **16, 32, 64, 128, 256, 512, 1024 and 2048 pixels**
 ## Use in Inkscape
 
 1. In **Inkscape → Preferences → System**, open the **User Extensions** folder.
-2. Copy [export-square-pngs.inx](export-square-pngs.inx) [export-square-pngs.py](export-square-pngs.py), and [export-square-pngs.sh](export-square-pngs.sh) into that folder and restart Inkscape.
+2. Copy all three files into that folder, keeping them together, then restart Inkscape.
+
+   - [export-square-pngs.inx](export-square-pngs.inx) registers the menu entry and defines the dialog.
+   - [export-square-pngs.sh](export-square-pngs.sh) launches the exporter.
+   - [export-square-pngs.py](export-square-pngs.py) renders the PNGs.
 3. Open a document and choose **Extensions → Export → Export Square PNGs**.
 4. Use the **…** button to create a destination folder in the file browser, or type the path to an existing folder. Enter a six-digit background colour such as `FFFFFF`, without the leading `#`, set **Sizes in pixels** if needed, then click **Apply**. Enter sizes separated by commas, such as `32, 128, 512`.
 
